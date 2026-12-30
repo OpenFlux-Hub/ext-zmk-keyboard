@@ -1,0 +1,30 @@
+{
+  "id": "zmk-keyboard",
+  "type": "device",
+  "supportMode": "standalone-driver",
+  "name": "ZMK Studio 客制化键盘驱动",
+  "vendor": "zmk",
+  "category": "keyboard",
+  "version": "0.3.0",
+  "sdkApiVersion": 1,
+  "minHubVersion": "1.3.0",
+  "entry": "./src/index.js",
+  "hidFilters": [],
+  "serialFilters": [
+    {
+      "usbVendorId": 7504,
+      "usbProductId": 24926
+    }
+  ],
+  "companionFilters": [],
+  "provides": [],
+  "permissions": [
+    "webserial",
+    "webbluetooth",
+    "storage",
+    "notify"
+  ],
+  "author": "OpenFlux Hub Community",
+  "license": "MIT",
+  "description": "OpenFlux SDK v1 standalone device extension for ZMK Studio wireless/split keyboards over WebSerial and BLE GATT."
+}
